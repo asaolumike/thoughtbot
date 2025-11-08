@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thoughtbot Clone</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #201313;
+      font-family: 'Courier New', monospace;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 50px;
+      background-color: #201313;
+      position: relative;
+    }
+
+    .logo-section {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-section img {
+      width: 40px;
+      height: 40px;
+    }
+
+    .logo-section h3 {
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-item > a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .nav-item > a:hover {
+      color: #ece80c; /* changes color when hovered */
+    }
+
+    /* Dropdown Menu */
+    .dropdown {
+      display: none;
+      position: absolute;
+      top: 35px;
+      left: 0;
+      background-color: #2b1b1b;
+      border-radius: 4px;
+      padding: 10px 0;
+      min-width: 160px;
+    }
+
+    .dropdown a {
+      display: block;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .dropdown a:hover {
+      background-color: #3a2222;
+      color: #ece80c;
+    }
+
+    /* Show dropdown on hover */
+    .nav-item:hover .dropdown {
+      display: block;
+    }
+
+    /* Small ▼ symbol beside dropdown links */
+    .nav-item > a::after {
+      content: " ▼";
+      font-size: 12px;
+    }
+
+    /* Remove arrow from non-dropdown items */
+    .no-arrow::after {
+      content: "";
+    }
+    h1 {
+     font-size: 45px;
+    
+     font-style: normal;
+     font-display: auto;
+     word-break: 5px;
+     text-align: justify;
+     margin-top:-40px;
+     margin-left: 60px;
+    }
+    .mainmenu {
+     text-align: justify;
+     margin-top:-10px;
+     margin-left: 60px;
+     color: white;
+     font-family:Arial, Helvetica, sans-serif;
+      font-weight: 50;
+      letter-spacing: 4px;
+      word-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo-section">
+      <img src="thoughtbot logo.png" alt="thoughtbot logo">
+      <h3>thoughtbot</h3>
+    </div>
+
+    <nav class="nav-links">
+      <div class="nav-item">
+        <a href="#">Services</a>
+        <div class="dropdown">
+          <a href="#">Product Design</a>
+          <a href="#">Web Development</a>
+          <a href="#">App Development</a>
+        </div>
+      </div>
+
+      <div class="nav-item no-arrow"><a href="#">Case Studies</a></div>
+      <div class="nav-item no-arrow"><a href="#">Blog</a></div>
+
+      <div class="nav-item">
+        <a href="#">Resources</a>
+        <div class="dropdown">
+          <a href="#">Guides</a>
+          <a href="#">Workshops</a>
+          <a href="#">Open Source</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <div class="mainmenu">
+      <br><br><br>  <h1>Let’s make your <br> product and team <br> a success</h1>
+      <p>thoughtbot is your expert partner for product design and <br> development.
+         We help our clients lead the way through <br> better products, faster teams, and stronger growth.</p>
+          </div>  </main>
+
+</body>
+</html>
